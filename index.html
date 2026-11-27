@@ -1,324 +1,154 @@
-<!DOCTYPE HTML>
-<!--
-	Paradigm Shift by HTML5 UP
-	html5up.net | @ajlkn <a href="www.linkedin.com/in/abdoulaye-tangara-9219a2293">LinkedIn</a> / <a href="https://html5up.net">HTML5 UP</a>
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
-	<span class="image main"><img src="images/pic02.jpg" alt="" /></span> # Pour inclure une photo
--->
-<html>
-	<head>
-		<title>Abdoulaye Tangara</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<meta name="description" content="" />
-		<meta name="keywords" content="" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-	</head>
-	<body class="is-preload">
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101f24">
+    <meta name="description" content="Portfolio d’Abdoulaye Tangara, économiste quantitatif et data scientist. Projets en risque bancaire, machine learning et analyse économique.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Abdoulaye Tangara — Économie & Data">
+    <meta property="og:description" content="Économétrie, science des données et analyse des risques au service de la décision.">
+    <title>Abdoulaye Tangara — Économie & Data</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+    <header class="site-header">
+      <a class="wordmark" href="#accueil" aria-label="Abdoulaye Tangara, accueil">AT<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">Menu <span aria-hidden="true">+</span></button>
+      <nav id="navigation" class="navigation" aria-label="Navigation principale">
+        <a href="#profil">Profil</a>
+        <a href="#projets">Projets</a>
+        <a href="#parcours">Parcours</a>
+        <a href="#competences">Compétences</a>
+        <a class="nav-contact" href="#contact">Me contacter <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
 
-		<!-- Wrapper -->
-			<div id="wrapper">
+    <main id="contenu">
+      <section class="hero" id="accueil" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> France <span class="eyebrow-divider">/</span> Master 1 ECA, 2026–2027</p>
+          <h1 id="hero-title">Les données<br>racontent. <em>J’analyse.</em></h1>
+          <p class="hero-intro">Je suis Abdoulaye Tangara, économiste quantitatif et data scientist, actuellement en Master 1 Économie comportementale et appliquée à l’Université Paris Nanterre. Je mobilise l’économétrie, les statistiques et le machine learning pour analyser des enjeux économiques et financiers et éclairer la décision.</p>
+          <p class="hero-note">Économétrie <span>·</span> Finance quantitative <span>·</span> Machine learning</p>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="chart-card">
+            <div class="chart-top"><span>Signal &amp; décision</span><span class="chart-dots">•••</span></div>
+            <svg class="chart" viewBox="0 0 420 220" role="presentation" focusable="false">
+              <path class="gridline" d="M20 45H400M20 95H400M20 145H400M20 195H400" />
+              <path class="chart-fill" d="M20 165C53 154 54 128 84 140S121 162 151 119 202 132 230 101 274 119 302 83 345 93 370 52 388 66 400 35V205H20Z" />
+              <path class="chart-line" d="M20 165C53 154 54 128 84 140S121 162 151 119 202 132 230 101 274 119 302 83 345 93 370 52 388 66 400 35" />
+              <circle class="chart-point" cx="370" cy="52" r="5" />
+            </svg>
+            <div class="chart-legend"><span><i></i>Analyse</span><span>Des données aux décisions</span></div>
+          </div>
+          <div class="float-tag tag-top">Statistiques <b>+</b></div>
+          <div class="float-tag tag-bottom"><span class="tag-icon">∑</span> Économie appliquée</div>
+          <div class="hero-number">01 <span>—</span> 08</div>
+        </div>
+      </section>
 
-				<!-- Intro -->
-					<section class="intro">
-						<header>
-							<h1>Abdoulaye Tangara</h1>
-							<p>Étudiant en Master en Économie Quantitative & Calculable </p><br />
-							<p class="blink">2 ans d'expérience</p>
-							<ul class="actions">
-								<!-- Nouveau -->
-							<li><a href="#first" class="arrow scrolly"><span class="label">Next</span></a></li>
+      <section class="intro-section section-wrap" id="profil" aria-labelledby="profil-title">
+        <div class="section-index">01 <span>/</span> PROFIL</div>
+        <div class="intro-grid">
+          <h2 id="profil-title">La rigueur de l’économiste.<br><em>La curiosité du data scientist.</em></h2>
+          <div class="intro-text">
+            <p>Mon parcours croise économie quantitative, statistique et science des données. Après des expériences en banque centrale, télécommunications et recherche appliquée, je poursuis aujourd’hui un <strong>Master 1 Économie comportementale et appliquée à l’Université Paris Nanterre</strong>.</p>
+            <p>J’aime relier une question concrète à une méthode claire : explorer les données, construire un modèle interprétable et communiquer ce qu’il permet — ou ne permet pas — de conclure.</p>
+            <a class="underlined-link" href="https://github.com/ABLO1234" target="_blank" rel="noreferrer">Voir mon GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div class="stat-row" aria-label="Repères de mon parcours">
+          <div class="stat"><strong>08</strong><span>projets présentés</span></div>
+          <div class="stat"><strong>03</strong><span>domaines d’intérêt : économie appliquée, risque financier et data science</span></div>
+          <div class="stat"><strong>M1</strong><span>Économie comportementale &amp; appliquée</span></div>
+          <div class="stat"><strong>3×</strong><span>major de promotion au cours de mes formations précédentes</span></div>
+        </div>
+      </section>
 
-							</ul>
-						</header>
-						<div class="content">
-							<span class="image fill" data-position="center"><img src="images/photo_profil.jpg" alt="" /></span>
-						</div>
-					</section>
+      <section class="projects-section" id="projets" aria-labelledby="projects-title">
+        <div class="section-wrap">
+          <div class="section-index">02 <span>/</span> SÉLECTION</div>
+          <div class="section-heading">
+            <div><p class="eyebrow">Du problème à l’analyse</p><h2 id="projects-title">Projets <em>choisis.</em></h2></div>
+            <p>Des cas d’étude en risque financier, prévision et outils d’aide à la décision. Chaque projet part d’une question métier et aboutit à un résultat exploitable.</p>
+          </div>
+          <div class="project-grid">
+            <article class="project-card project-featured">
+              <div class="project-visual visual-credit"><span class="visual-label">01 / RISK MODELLING</span><div class="credit-visual"><div class="credit-circle"><span>PD</span><b>LGD</b><i>EAD</i></div><div class="credit-bars"><i></i><i></i><i></i><i></i><i></i></div></div><span class="visual-foot">IFRS 9 <span>·</span> BÂLE III</span></div>
+              <div class="project-content"><div class="project-meta"><span>Risque de crédit</span><span>Python · LightGBM</span></div><h3>Mesurer la perte attendue</h3><p><b>Problème.</b> Comment estimer le risque de défaut et l’exposition pour mieux anticiper les pertes d’un portefeuille de prêts ?</p><p><b>Réalisation.</b> Pipeline PD, LGD et EAD, staging IFRS 9 et suivi de dérive. Le dépôt documente une analyse de 2,26 millions de prêts et une sélection parcimonieuse de variables.</p><a href="https://github.com/ABLO1234/Credit-Scoring-PD-LGD-EAD" target="_blank" rel="noreferrer" class="project-link">Voir le projet <span aria-hidden="true">↗</span></a></div>
+            </article>
+            <article class="project-card">
+              <div class="project-visual visual-fraud"><span class="visual-label">02 / ANOMALY DETECTION</span><div class="fraud-visual"><div class="node node-a">€</div><div class="node node-b">€</div><div class="node node-c">€</div><div class="node node-d">!</div><span class="flow flow-a"></span><span class="flow flow-b"></span><span class="flow flow-c"></span></div><span class="visual-foot">TRANSACTIONS <span>·</span> SIGNAUX FAIBLES</span></div>
+              <div class="project-content"><div class="project-meta"><span>Fraude bancaire</span><span>Python · XGBoost</span></div><h3>Détecter les opérations atypiques</h3><p><b>Problème.</b> Identifier des transactions frauduleuses dans un jeu où elles sont rares et parfois fragmentées.</p><p><b>Réalisation.</b> Analyse de 6,36 millions de transactions, création d’indicateurs de cohérence des soldes et classification supervisée.</p><a href="https://github.com/ABLO1234/Fraud-Detection-Modeling" target="_blank" rel="noreferrer" class="project-link">Voir le projet <span aria-hidden="true">↗</span></a></div>
+            </article>
+            <article class="project-card">
+              <div class="project-visual visual-stress"><span class="visual-label">03 / SCENARIO ANALYSIS</span><div class="stress-visual"><span class="stress-chip">NORMAL</span><span class="stress-chip">ADVERSE</span><span class="stress-chip stress-active">SÉVÈRE</span><div class="stress-wave"></div><span class="stress-axis">Liquidité disponible</span></div><span class="visual-foot">SCÉNARIOS <span>·</span> MONTE CARLO</span></div>
+              <div class="project-content"><div class="project-meta"><span>Risque de liquidité</span><span>Python · ML</span></div><h3>Explorer la résilience bancaire</h3><p><b>Problème.</b> Comprendre comment des scénarios adverses peuvent affecter les flux de trésorerie et le P&amp;L.</p><p><b>Réalisation.</b> Framework de stress tests avec scénarios, simulation Monte Carlo et modèles prédictifs pour explorer les sensibilités.</p><a href="https://github.com/ABLO1234/Stress-Test-Modeling" target="_blank" rel="noreferrer" class="project-link">Voir le projet <span aria-hidden="true">↗</span></a></div>
+            </article>
+            <article class="project-card">
+              <div class="project-visual visual-portfolio"><span class="visual-label">04 / PORTFOLIO ANALYTICS</span><div class="portfolio-visual"><div class="portfolio-ring ring-one"></div><div class="portfolio-ring ring-two"></div><div class="portfolio-ring ring-three"></div><span class="portfolio-center">R / σ</span><span class="portfolio-dot dot-one"></span><span class="portfolio-dot dot-two"></span><span class="portfolio-dot dot-three"></span></div><span class="visual-foot">RENDEMENT <span>·</span> RISQUE</span></div>
+              <div class="project-content"><div class="project-meta"><span>Finance quantitative</span><span>Python · Streamlit</span></div><h3>Construire un portefeuille équilibré</h3><p><b>Problème.</b> Comparer le couple rendement-risque de plusieurs allocations d’actifs.</p><p><b>Réalisation.</b> Application interactive inspirée de Markowitz, avec données de marché, simulation Monte Carlo et visualisation d’allocations.</p><a href="https://github.com/ABLO1234/portefolix" target="_blank" rel="noreferrer" class="project-link">Voir le projet <span aria-hidden="true">↗</span></a></div>
+            </article>
+            <article class="project-card">
+              <div class="project-visual visual-sales"><span class="visual-label">05 / BUSINESS INTELLIGENCE</span><div class="sales-visual"><div class="sales-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="sales-line"></div><span class="sales-tooltip">Ventes / période</span></div><span class="visual-foot">VENTES <span>·</span> CLIENTS <span>·</span> PRODUITS</span></div>
+              <div class="project-content"><div class="project-meta"><span>Analyse commerciale</span><span>Python · Streamlit</span></div><h3>Rendre les ventes lisibles</h3><p><b>Problème.</b> Repérer les périodes fortes, les produits qui performent et les segments clients à suivre.</p><p><b>Réalisation.</b> Tableau de bord interactif avec filtres, graphiques et vues par produit, clientèle et zone géographique.</p><a href="https://github.com/ABLO1234/Tableau_de_bord_pour_supermarche" target="_blank" rel="noreferrer" class="project-link">Voir le projet <span aria-hidden="true">↗</span></a></div>
+            </article>
+            <article class="project-card project-text-card">
+              <div class="project-content"><div class="project-meta"><span>Autres cas d’étude</span><span>Analyse · Modélisation</span></div><h3>Une démarche réutilisable</h3><p><b>Churn.</b> Préparation des données, ACP et régression logistique pour éclairer la fidélisation client.</p><p><b>Prix automobile.</b> Analyses exploratoires et application Streamlit pour estimer un prix selon les caractéristiques du véhicule.</p><p><b>Collecte vocale.</b> Tableau de bord de suivi des enregistrements, scénarios et éléments manquants pour une collecte en bamanakan.</p><div class="mini-links"><a href="https://github.com/ABLO1234/churn_modeling" target="_blank" rel="noreferrer">Churn ↗</a><a href="https://github.com/ABLO1234/Prediction_prix_voiture" target="_blank" rel="noreferrer">Prix auto ↗</a><a href="https://github.com/ABLO1234/data_collection_dashbord" target="_blank" rel="noreferrer">Collecte ↗</a></div></div>
+            </article>
+          </div>
+          <p class="project-disclaimer">Les chiffres et résultats cités correspondent à ce qui est documenté dans les dépôts; ils dépendent des jeux de données et des protocoles d’évaluation de chaque projet.</p>
+          <a class="all-projects" href="https://github.com/ABLO1234?tab=repositories" target="_blank" rel="noreferrer">Tous les dépôts GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
 
-				<!-- Section -->
-					<section id="first">
-						<header>
-							<h2>Mes compétences</h2>
-							<ul class="actions">
-								<li><a href="#first" class="arrow scrolly"><span class="label">Next</span></a></li>
-							</ul>
-						</header>
-						<div class="content">
-							<p><h3><strong>🔹  Expertise en Analyse et Modélisation de Données</strong></h3></p>
-							<ul>
-								<li>
-								Je suis passionné par la transformation des données brutes en informations stratégiques. Grâce à une approche rigoureuse et scientifique, je maîtrise l'ensemble du cycle d'analyse de données, à savoir :
-								</li>
-							</ul>
-							<ul>
-								<strong>Préparation des données :</strong> Nettoyage et structuration de données imparfaites et/ou complexes pour en garantir la qualité et la fiabilité.<br />
-								<strong>Analyse exploratoire :</strong> Identification des tendances, des schémas et des insights clés à travers des outils statistiques avancés et des techniques de visualisation.<br />												
-								<strong>Modélisation :</strong> Développement de modèles de machine learning adaptés à divers domaines (finance, marketing, énergie, etc.), en optimisant les performances pour répondre à des problématiques spécifiques.<br />
-								
-							</ul>
-							<ul>
-								<li>Je suis également compétent dans la <strong>conduite d'enquêtes et d'études scientifiques</strong> avec des outils comme <strong>KoboToolBox, IBM SPSS</strong>, en assurant leur conception méthodologique, leur réalisation sur le terrain et leur analyse approfondie. Ces capacités me permettent de proposer des solutions basées sur des données concrètes et d'apporter une valeur ajoutée stratégique aux projets sur lesquels je travaille.</li>
-							</ul>
-							<p>
-							Avec une expertise dans des langages de programmation 🔧 tels que <strong>Python, SQL</strong> etc., et une maîtrise des techniques de machine learning 🤖 (<em>régressions, arbres de décision, clustering, etc.</em>), je suis capable d'apporter une réponse adaptée aux besoins analytiques et décisionnels dans divers contextes.
-							</p>
-						</div>
-					</section>
-				<!-- Section -->
-					<section>
-						<header>
-							<h2>Mes Projets personnels</h2>
-							<ul class="actions">
-								<li><a href="#first" class="arrow scrolly"><span class="label">Next</span></a></li>
-							</ul>
-						</header>
-						<div class="content">
-							<!-- Nouveau -->
-							<h3>🔹 Analyse de l’Impact d’une Nouvelle Landing Page sur le Taux de Conversion : A/B Testing et Évaluation Statistique </h3>
-						<ul>
-							<strong>Objectif :</strong> L'objectif de ce projet était d’évaluer l’impact d’une nouvelle page web sur le taux de conversion des utilisateurs, c’est-à-dire le pourcentage d’acheteurs parmi les visiteurs. L’entreprise souhaitait savoir si cette nouvelle version améliorait significativement les ventes par rapport à l’ancienne page.<br />
-							
-							<strong>Méthodes :</strong> Hypothèses testées :
-							<li>H₀ (hypothèse nulle) : La nouvelle page n’a pas d’effet significatif sur le taux de conversion.</li>
-							<li>H₁ (hypothèse alternative) : La nouvelle page améliore le taux de conversion.</li>
-							<li>Indicateur clé analysé : <strong>Taux de conversion.</strong></li>
-							<li>Test statistique utilisé : Test Z pour comparer les proportions.</li><br />
-							<strong>Résultats :</strong>
-							<li>Statistique de test (z) : <strong><span class="highlight">1.237 </span></strong></li>
-							<li>p-value : <strong><span class="highlight" >0.216 (supérieure à 0.05, donc pas de rejet de H₀)</span></strong></li>
+      <section class="journey-section section-wrap" id="parcours" aria-labelledby="journey-title">
+        <div class="section-index">03 <span>/</span> PARCOURS</div>
+        <div class="section-heading journey-heading"><div><p class="eyebrow">Économie, terrain, données</p><h2 id="journey-title">Des contextes variés.<br><em>Une même exigence.</em></h2></div><p>À chaque étape, une question différente — et le même souci de produire une analyse fiable, compréhensible et utile.</p></div>
+        <h3 class="timeline-heading">Expérience professionnelle</h3>
+        <div class="timeline">
+          <article class="timeline-item"><div class="timeline-date">Juin — juillet 2026</div><div><h3>Stagiaire chargé des études et de la statistique</h3><p>BCEAO · Analyses économiques, prévision de l’inflation et balance des paiements</p></div><span class="timeline-mark" aria-hidden="true">01</span></article>
+          <article class="timeline-item"><div class="timeline-date">Février — juin 2026</div><div><h3>FinTech &amp; AI Product Manager</h3><p>RobotsMali – IA4D Lab · Études de marché, produits numériques, reconnaissance et synthèse vocales</p></div><span class="timeline-mark" aria-hidden="true">02</span></article>
+          <article class="timeline-item"><div class="timeline-date">Avril — juillet 2025</div><div><h3>Stagiaire Data Scientist</h3><p>Orange Mali · Analyse des performances commerciales et des facteurs associés au chiffre d’affaires</p></div><span class="timeline-mark" aria-hidden="true">03</span></article>
+          <article class="timeline-item"><div class="timeline-date">Octobre 2023 — février 2025</div><div><h3>Consultant freelance en analyse de données</h3><p>Faculté de Médecine et d’Odonto-Stomatologie · Données médicales et recherche appliquée</p></div><span class="timeline-mark" aria-hidden="true">04</span></article>
+          <article class="timeline-item"><div class="timeline-date">Septembre — octobre 2023</div><div><h3>Stagiaire Data Analyst</h3><p>Orange Mali · Comportements clients, KPI, campagnes promotionnelles et veille tarifaire</p></div><span class="timeline-mark" aria-hidden="true">05</span></article>
+          <article class="timeline-item"><div class="timeline-date">Mai — juillet 2023</div><div><h3>Stagiaire statisticien</h3><p>Observatoire économique et statistique d’Afrique subsaharienne · Gestion et contrôle qualité de bases de données</p></div><span class="timeline-mark" aria-hidden="true">06</span></article>
+        </div>
+        <h3 class="timeline-heading education-heading">Formation</h3>
+        <div class="timeline">
+          <article class="timeline-item current"><div class="timeline-date">2026 — 2027 <span>EN COURS</span></div><div><h3>Master 1 Économie comportementale et appliquée</h3><p>Université Paris Nanterre · France</p></div><span class="timeline-mark" aria-hidden="true">01</span></article>
+          <article class="timeline-item"><div class="timeline-date">2024 — 2026</div><div><h3>Master Économie quantitative calculable</h3><p>Option économétrie appliquée · Université des Sciences Sociales et de Gestion de Bamako</p></div><span class="timeline-mark" aria-hidden="true">02</span></article>
+          <article class="timeline-item"><div class="timeline-date">2021 — 2023</div><div><h3>DUT Statistique et traitement informatique des données</h3><p>Centre de Formation et de Perfectionnement en Statistique · Bamako</p></div><span class="timeline-mark" aria-hidden="true">03</span></article>
+          <article class="timeline-item"><div class="timeline-date">2017 — 2020</div><div><h3>Licence Ingénierie économique et financière</h3><p>Université des Sciences Sociales et de Gestion de Bamako</p></div><span class="timeline-mark" aria-hidden="true">04</span></article>
+        </div>
+      </section>
 
-							<li>Différence observée : <strong><span class="highlight" style="color: green;">+0.15%</span></strong>, soit un léger avantage pour la nouvelle page, mais insignifiant.</li>
+      <section class="skills-section" id="competences" aria-labelledby="skills-title">
+        <div class="section-wrap">
+          <div class="section-index">04 <span>/</span> SAVOIR-FAIRE</div>
+          <div class="section-heading"><div><p class="eyebrow">Méthodes &amp; outils</p><h2 id="skills-title">Ce que je <em>mobilise.</em></h2></div><p>Des bases quantitatives solides, complétées par des outils adaptés à chaque question.</p></div>
+          <div class="skills-grid">
+            <article class="skill-card"><span class="skill-number">01</span><h3>Économie &amp; méthodes</h3><p>Économétrie appliquée · Statistiques · Évaluation empirique · Analyse de données · Modélisation prédictive</p></article>
+            <article class="skill-card"><span class="skill-number">02</span><h3>Risque &amp; finance</h3><p>Risque de crédit · PD / LGD / EAD · IFRS 9 · Bâle III · Stress testing · Analyse de portefeuille</p></article>
+            <article class="skill-card"><span class="skill-number">03</span><h3>Data &amp; programmation</h3><p>Python · R · SQL · SAS · scikit-learn · Power BI · Tableau · Power Query · Excel / VBA</p></article>
+            <article class="skill-card"><span class="skill-number">04</span><h3>Produits &amp; communication</h3><p>Visualisation · Tableaux de bord · Qualité des données · Analyse fonctionnelle · Français courant · Anglais B2</p></article>
+          </div>
+          <div class="certifications"><span>FORMATIONS COMPLÉMENTAIRES</span><p>Banque mondiale — Recherche de terrain &amp; évaluation de projet, Data Visualization <i>·</i> IDEP — Modélisation macroéconomique <i>·</i> Data Analytics Bootcamp <i>·</i> Python, Machine Learning et SQL</p></div>
+        </div>
+      </section>
 
-							<li>Erreur standard :  <strong><span class="highlight">0.12%</span></strong> (précision élevée grâce à un grand échantillon).</li>
-
-							<li>Intervalle de confiance à 95% : [<strong><span class="highlight" style="color: rgb(255, 0, 0);">-0.38%</span></strong>, <strong><span class="highlight" style="color: green;">+0.09%</span></strong>] → Inclut 0, donc aucun effet significatif.</li><br />
-							L'analyse montre que la nouvelle page n'apporte aucune amélioration statistiquement significative du taux de conversion. La faible différence observée (+0.15%) peut être attribuée au hasard, et l’intervalle de confiance indique même une possible baisse des conversions. Il est donc recommandé de conserver l’ancienne page plutôt que de déployer la nouvelle.<br />
-							<a href="fichiers/abtesting_vf.pdf" download class="btn">📥 <strong>Télécharger le projet</strong></a>
-						</ul>
-
-
-						
-							<h3>🔹 Optimisation d'une Campagne de Marketing avec le Machine Learning</h3>
-						<p>
-							<strong>Objectif :</strong> Maximiser l'impact des campagnes marketing grâce à l'analyse des données et au machine learning.<br />
-							<strong>Méthodes :</strong> Clustering K-Means identifiant 4 segments de clients en fonction des revenus et des habitudes de consommation.<br />
-							<strong>Résultats :</strong> Prédiction de réponse aux campagnes avec une précision de <strong><span class="highlight">89 %</span></strong> à l'aide d'un modèle Random Forest.<br />
-							<a href="fichiers/campaignmodeling.pdf" download class="btn">📥 <strong>Télécharger le projet</strong></a>
-						</p>
-							
-							
-							<h3>🔹 Scoring de Crédit Bancaire avec le Machine Learning</h3>
-						<p>
-							<strong>Objectif :</strong> Développer un modèle de scoring de crédit pour prédire les probabilités de remboursement de prêts.<br />
-							<strong>Méthodes :</strong> Régression Logistique et Arbres de Décision appliqués en Python (pandas, NumPy, scikit-learn, imbalanced-learn).<br />
-							<strong>Résultats :</strong>   <strong><span class="highlight">AUC-ROC > 0,75</span></strong>, améliorant l’évaluation des risques de crédit.
-							<a href="fichiers/scoring_bank.pdf" download class="btn">📥 <strong>Télécharger le projet</strong></a>
-						</p>
-							
-							<h3>🔹 Optimisation de Portefeuille avec le Modèle de Markowitz</h3>
-						<p>
-							<strong>Objectif :</strong> Optimiser un portefeuille d’investissement pour maximiser le rendement et minimiser le risque.<br />
-							<strong>Méthodes :</strong> Analyse financière et programmation sur des données boursières du CAC 40.<br />
-							<strong>Résultats :</strong> Rendement annuel de <strong><span class="highlight" style="color: green;">12,92 %</span></strong>, volatilité de <strong><span class="highlight">8,17 %</span></strong>, et ratio de Sharpe de <strong></strong><span class="highlight">1,34</span></strong><br />.
-							<a href="fichiers/financalmodeling.pdf" download class="btn">📥 <strong>Télécharger le projet</strong></a>
-						</p>
-							
-							<h3>🔹 Prédiction du Churn avec le Machine Learning</h3>
-							<p>
-							<strong>Objectif :</strong> Prédire l’attrition des clients pour une plateforme par abonnement.<br />
-							<strong>Méthodes :</strong> Analyse exploratoire des données, sélection de variables, réduction dimensionnelle.<br />
-							<strong>Résultats :</strong> Identification des principaux facteurs de churn et modèle prédictif avec une précision de <strong><span class="highlight">80 %</span></strong>.<br />
-							
-							<a href="fichiers/churn.pdf" download class="btn">📥 <strong>Télécharger le projet</strong></a>
-						</p>
-							
-						</div>
-					</section>
-
-				<!-- Section -->
-					<section>
-						<header>
-							<h2>Expériences Professionnelles</h2>
-						</header>
-						<div class="content">
-							<!-- Section -->
-								<section>
-									<header>
-									<h3>Bénévole Statisticien & Suivi-Évaluation | ONG ACAMali (Oct 2024 – Fév 2025)</h3>
-									</header>
-									<div class="content">
-										<div class="gallery">
-											<ul>
-												<li><strong>Collecte et analyse des indicateurs quantitatifs et qualitatifs des projets.</strong><br /></li>
-												<li><strong>Développement d'une base de données pour le suivi des activités des projets.</strong> <br /></li>
-												<li><strong>Garantie de la qualité des données par des visites régulières sur le terrain.</strong><br /></li>
-												<li><strong>Conception et mise en œuvre d'un système de suivi et d'évaluation des projets de l'ONG.</strong></li>
-											</ul>
-										</div>
-									</div>
-								</section>
-
-							<!-- Section -->
-								<section>
-									<header>
-										<h3>Analyste de Données Freelance | FMOS & ENS Mali (Oct 2023 – Présent)</h3>
-									</header>
-									<div class="content">
-										<div class="gallery">
-											<ul>
-												<li><strong>Conception de modèles de saisie de données pour la collecte de données médicales et éducatives.</strong><br /></li>
-													<li><strong>Traitement et analyse de bases de données complexes.</strong> <br /></li>
-														<li><strong>Assistance technique en rédaction scientifique</strong><br /></li>
-											</ul>
-										</div>
-									</div>		
-								</section>
-								<section>
-									<header>
-										<h3>Stagiaire - Statisticien | Unité de Planification des Statistiques Agricoles (CPS-SDR) (Oct 2023 – Nov 2024)</h3>
-									</header>
-									<div class="content">
-										<div class="gallery">
-											<ul>
-												<li><strong>Collecte, traitement et analyse des données d'enquêtes agricoles.</strong><br /></li>
-													<li><strong>Développement d'un tableau de bord pour évaluer les indicateurs agricoles.</strong> <br /></li>
-														<li><strong>Contribution à la compilation de l'annuaire statistique.</strong><br /></li>
-											</ul>
-										</div>
-									</div>		
-								</section>
-								<section>
-									<header>
-										<h3>Stagiaire - Data Analyst | Orange Mali (Département Marketing) (Sept 2023 – Oct 2023)</h3>
-									</header>
-									<div class="content">
-										<div class="gallery">
-											<ul>
-												<li><strong>Analyse des comportements clients à l’aide de méthodes statistiques.</strong><br /></li>
-												<li><strong>Suivi des opérations clients et lancement de campagnes promotionnelles.</strong> <br /></li>
-												<li><strong>Rédaction de rapports hebdomadaires pour évaluer la performance des campagnes.</strong><br /></li>
-											</ul>
-										</div>
-									</div>		
-								</section>								
-
-								<section>
-									<header>
-									<h3>Stagiaire - Statisticien | AFRISTAT (Juin 2023 – Août 2023)</h3>
-									</header>
-									<div class="content">
-										<div class="gallery">
-											<ul>
-											<li><strong>Gestion et mise à jour des bases de données économiques et statistiques du portail Super Jupiter.</strong><br /></li>
-											</ul><br />
-											
-										</div>
-									</div>		
-								</section>
-
-
-								<!-- Nouveau-->
-
-								<p><strong>Vous pouvez Télécharger  <ci-joint>mon CV</ci-joint></strong><br /></p>
-								<a href="fichiers/CV_Francais.pdf" download class="btn">📥 <strong>Version Française</strong></a>
-								<a href="fichiers/CV_Anglais.pdf" download class="btn">📥 <strong>English Version</strong></a>
-						</div>
-					</section>
-				<!-- Section 
-					<section>
-						<header>
-							<h2>Duis sed adpiscing veroeros amet</h2>
-						</header>
-						<div class="content">
-							<p><strong>Proin tempus feugiat</strong> sed varius enim lorem ullamcorper dolore aliquam aenean ornare velit lacus, ac varius enim lorem ullamcorper dolore.</p>
-							<ul class="actions">
-								<li><a href="#" class="button primary large">Get Started</a></li>
-								<li><a href="#" class="button large">Learn More</a></li>
-							</ul>
-						</div>
-					</section> -->
-
-				<!-- Section -->
-					<section>
-						<header>
-							<h2>Comment me contacter?</h2>
-						</header>
-						<div class="content">
-							<p><strong>Facile ! </strong> Vous pouvez directement m'envoyer un message, ci-dessous, ou m'écrire sur les autres plateformes où je publie regulièrement des articles</p>
-							<form>
-								<div class="fields">
-									<div class="field half">
-										<input type="text" name="name" id="name" placeholder="Name" />
-									</div>
-									<div class="field half">
-										<input type="email" name="email" id="email" placeholder="Email" />
-									</div>
-									<div class="field">
-										<textarea name="message" id="message" placeholder="Message" rows="7"></textarea>
-									</div>
-								</div>
-								<ul class="actions">
-									<li><input type="submit" value="Send Message" class="button primary" /></li>
-								</ul>
-							</form>
-						</div>
-						<footer>
-							<ul class="items">
-								<li>
-									<h3>Adresse Email</h3>
-									<a href="mailto:abdoulayetangara722@gmail.com">abdoulayetangara722@gmail.com</a> <!-- Nouveau-->
-								</li>
-								<li>
-									<h3>N° de Téléphone</h3> <!-- Nouveau-->
-									<a href="+22372228699">(+223) 72-22-86-99</a><br />
-									<a href="+22365697753">(+223) 65-69-77-53</a>
-								</li>
-								<li>
-									<h3>Address</h3>
-									<span>Bamako, Niamana, Cité Tellem</span>
-								</li>
-								<li>
-									<h3>Autre Contact</h3>
-									<ul class="icons">
-										<li><a href="www.linkedin.com/in/abdoulaye-tangara-9219a2293" class="icon brands fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
-										<li><a href="https://github.com/ABLO1234" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
-									</ul>
-								</li>
-							</ul>
-						</footer>
-					</section>
-
-				<!-- Copyright -->
-					<div class="copyright">&copy; Abdoulaye Tangara. All rights reserved.</div>
-
-			</div>
-
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.scrolly.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
-		<!-- Nouveau -->
-
-
-
-			<script>
-				window.onload = function() {
-					// Fonction pour lire un texte avec synthèse vocale
-					function speak(text) {
-						let speech = new SpeechSynthesisUtterance(text);
-						speech.lang = "fr-FR"; // Langue française
-						speech.rate = 1; // Vitesse normale
-						speech.pitch = 1; // Hauteur normale
-						window.speechSynthesis.speak(speech);
-					}
-			
-					// Lancer la voix au chargement de la page
-					speak("Hello ! nous vous souhaitons la bienvenue et somme à la recherche d'opportinuté stumilante");
-				};
-			</script>
-		
+      <section class="contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="contact-orbit" aria-hidden="true"></div>
+        <div class="section-wrap contact-inner"><div class="section-index">05 <span>/</span> CONTACT</div><p class="eyebrow">Une question, un projet, une opportunité ?</p><h2 id="contact-title">Parlons <em>données.</em></h2><a class="contact-email" href="mailto:abdoulayetangara722@gmail.com">abdoulayetangara722@gmail.com <span aria-hidden="true">↗</span></a><div class="contact-links"><a href="https://linkedin.com/in/abdoulaye-tangara-092ba617b" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a><a href="https://github.com/ABLO1234" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a><span>France</span></div></div>
+      </section>
+    </main>
+    <footer class="site-footer"><a class="wordmark" href="#accueil">AT<span>.</span></a><p>Économie, données &amp; décisions.</p><p>© <span id="year">2026</span> Abdoulaye Tangara</p><a href="#accueil" class="back-top">Retour en haut ↑</a></footer>
+  </body>
 </html>
+
