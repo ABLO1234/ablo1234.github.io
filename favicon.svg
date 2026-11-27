@@ -1,6 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
   <rect width="64" height="64" rx="14" fill="#102126"/>
-  <path d="M13 46V18h7l13 17V18h7v28h-7L20 29v17z" fill="#f3f1e9"/>
-  <circle cx="51" cy="43" r="5" fill="#c7f36b"/>
+  <text x="32" y="43" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="800" letter-spacing="-1.5" fill="#f3f1e9">AT</text>
+  <circle cx="51" cy="49" r="3" fill="#c7f36b"/>
 </svg>
-
